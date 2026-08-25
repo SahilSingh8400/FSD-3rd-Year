@@ -51,28 +51,38 @@
 // console.log("three");
 
 const button = document.getElementById('btn');
-const resume = document.getElementById('resume');
-
+const cont = document.getElementById('container');
 
 const loader = document.createElement('h2');
-resume.appendChild(loader);
+container.appendChild(loader);
 
 function ping() {
-    try {
-        loader.innerText = '<h2 style=color:blue></h2>'
 
-        resume.innerHTML = `
-            <h2>Hello, my name is Sahil Singh</h2>
-            My college name is ABES EC<br>
-            Phone no. = 8400155388<br>
-            Email id = sahilsingh84007@gmail.com<br>
-        `;
-    } catch (e) {
-        loader.innerText = "<h2 style=color:red>Data failed to load</h2>";
-    } finally {
-        loader.innerText = "";
-    }
-    button.style.display="none";
+    loader.innerHTML = '<span style="color:blue">Loading Data...</span>';
+
+    setTimeout(() => {
+
+        try {
+            const h1 = document.createElement('h1');
+            h1.innerText = 'Welcome to the DOM';
+
+            const img = document.createElement('img');
+
+            img.src = 'https://s3.me-central-1.amazonaws.com/com.insurancemarket.wp/2024/06/image-125-40.jpg';
+            img.setAttribute('height', 200);
+            img.setAttribute('width', 200);
+
+            cont.appendChild(h1);
+            cont.appendChild(img);
+
+            loader.remove();
+
+        } catch (e) {
+            loader.innerHTML = '<span style="color:red">Data failed to load</span>';
+        }
+
+    }, 1000);
+
+    button.style.display = "none";
 }
-
-button.addEventListener('click', ping);
+button.addEventListener('click',ping)
