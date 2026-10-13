@@ -1,0 +1,40 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0f0;
+    color: rgb(0, 0, 0);
+     display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+h2 {
+    text-align: center;
+}
+
+.product {
+    padding: 15px;
+    margin: 15px;
+    width: 250px;
+    vertical-align: top;
+    height: 500px;
+    border: 2px solid black;
+}
+
+.product img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.product h3 {
+    font-size: 16px;
+}
+
+.product p {
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+}
