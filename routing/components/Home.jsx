@@ -1,6 +1,6 @@
 
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 
 function HomePage() {
     return (
@@ -17,6 +17,7 @@ function HomePage() {
                     </li>
                 </ul>
             </nav>
+            <Outlet></Outlet>
         </div>
     );
 }
